@@ -1,0 +1,7 @@
+{
+  "name": "artha-suri-kost",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Keuangan Artha Suri Kost - versi Vercel",
+  "engines": { "node": "22.x" }
+}
